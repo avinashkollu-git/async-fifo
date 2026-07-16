@@ -16,8 +16,8 @@
 
 Two production-style FIFO designs, each with a self-checking testbench and a reproducible open-source simulation flow:
 
-- **`rtl/sync_fifo.v`** — a single-clock FIFO. Parameterized `DATA_WIDTH` and a power-of-two `DEPTH`. Read and write pointers carry an extra wrap (MSB) bit so `full` and `empty` are never ambiguous even when the read and write pointers land on the same address, which lets the buffer hold all `DEPTH` entries. The read data path is registered.
-- **`rtl/async_fifo.v`** — a dual-clock FIFO for safe clock-domain crossing (CDC). Independent `wr_clk` and `rd_clk` domains, gray-coded pointers passed between them, two-flop synchronizers on every crossing, and registered `full`/`empty` flags. Follows the classic Cummings SNUG-2002 formulation.
+- **`rtl/sync_fifo.v`**: a single-clock FIFO. Parameterized `DATA_WIDTH` and a power-of-two `DEPTH`. Read and write pointers carry an extra wrap (MSB) bit so `full` and `empty` are never ambiguous even when the read and write pointers land on the same address, which lets the buffer hold all `DEPTH` entries. The read data path is registered.
+- **`rtl/async_fifo.v`**: a dual-clock FIFO for safe clock-domain crossing (CDC). Independent `wr_clk` and `rd_clk` domains, gray-coded pointers passed between them, two-flop synchronizers on every crossing, and registered `full`/`empty` flags. Follows the classic Cummings SNUG-2002 formulation.
 
 ---
 
@@ -35,10 +35,10 @@ When a design has two clocks that are asynchronous to each other, you cannot sim
 | Power-of-two depth, holds all `DEPTH` entries | Yes | Yes |
 | Extra wrap-bit pointers (unambiguous full/empty) | Yes | Yes |
 | Registered read data | Yes | Yes |
-| Independent write / read clocks | — | Yes |
-| Gray-coded pointer crossing | — | Yes |
-| Two-flop synchronizers | — | Yes |
-| Registered flags (no combinational pointer loop) | — | Yes |
+| Independent write / read clocks | No | Yes |
+| Gray-coded pointer crossing | No | Yes |
+| Two-flop synchronizers | No | Yes |
+| Registered flags (no combinational pointer loop) | No | Yes |
 | Self-checking testbench | Yes | Yes |
 
 ---
@@ -134,7 +134,7 @@ The fast writer fills the FIFO while the slower reader drains it; every data wor
 - **Two-flop synchronizers.** Every gray pointer passes through two back-to-back flip-flops in the destination domain. The first flop may go metastable when it samples a signal that changed too close to its clock edge; the second flop gives that metastability a full clock period to settle before the value is used, driving the probability of a metastable value propagating into logic to a negligible level.
 - **Registered flags break the combinational loop.** `full` and `empty` are registered rather than combinational. Computing a flag straight from `pointer → flag → pointer` would create a combinational path that folds back on the pointers; registering the flags cuts that loop and keeps the comparison timing clean.
 - **Wrap-bit full/empty scheme.** Both FIFOs use pointers one bit wider than the address. `empty` is when read and write pointers are fully equal; `full` is when the lower address bits match but the wrap (MSB) bit differs. This disambiguates the "pointers point at the same address" case and lets the buffer store all `DEPTH` entries instead of `DEPTH-1`.
-- **Reference.** Clifford E. Cummings, *"Simulation and Synthesis Techniques for Asynchronous FIFO Design,"* SNUG San Jose 2002 — the canonical treatment this async FIFO follows.
+- **Reference.** Clifford E. Cummings, *"Simulation and Synthesis Techniques for Asynchronous FIFO Design,"* SNUG San Jose 2002, the canonical treatment this async FIFO follows.
 
 ---
 
