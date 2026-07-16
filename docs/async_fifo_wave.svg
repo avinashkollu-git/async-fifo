@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="762" height="364" font-family="monospace" font-size="13">
+<rect width="762" height="364" fill="#0d1117"/>
+<text x="16" y="26" fill="#e6edf3" font-size="15" font-weight="bold">Async FIFO CDC: fast writer / slow reader</text>
+<text x="12" y="66" fill="#58a6ff">wr_en</text>
+<path d="M 170.0 44.0 L 204.3 44.0 L 204.3 44.0 L 238.6 44.0 L 238.6 44.0 L 273.0 44.0 L 273.0 44.0 L 307.3 44.0 L 307.3 44.0 L 341.6 44.0 L 341.6 44.0 L 375.9 44.0 L 375.9 44.0 L 410.2 44.0 L 410.2 44.0 L 427.4 44.0 L 427.4 44.0 L 444.6 44.0 L 444.6 78.0 L 593.3 78.0 L 593.3 78.0 L 639.0 78.0 L 639.0 78.0 L 742.0 78.0 L 742.0 78.0 L 742.0 78.0" fill="none" stroke="#3fb950" stroke-width="2"/>
+<text x="12" y="116" fill="#58a6ff">wr_data</text>
+<path d="M 170.0 98 L 176.0 111.0 L 170.0 124 L 198.3 124 L 204.3 111.0 L 198.3 98 Z" fill="#1f6feb22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="187.2" y="115" fill="#e6edf3" text-anchor="middle">0x0</text>
+<path d="M 204.3 98 L 210.3 111.0 L 204.3 124 L 232.6 124 L 238.6 111.0 L 232.6 98 Z" fill="#1f6feb22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="221.5" y="115" fill="#e6edf3" text-anchor="middle">0x1</text>
+<path d="M 238.6 98 L 244.6 111.0 L 238.6 124 L 267.0 124 L 273.0 111.0 L 267.0 98 Z" fill="#1f6feb22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="255.8" y="115" fill="#e6edf3" text-anchor="middle">0x2</text>
+<path d="M 273.0 98 L 279.0 111.0 L 273.0 124 L 301.3 124 L 307.3 111.0 L 301.3 98 Z" fill="#1f6feb22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="290.1" y="115" fill="#e6edf3" text-anchor="middle">0x3</text>
+<path d="M 307.3 98 L 313.3 111.0 L 307.3 124 L 335.6 124 L 341.6 111.0 L 335.6 98 Z" fill="#1f6feb22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="324.4" y="115" fill="#e6edf3" text-anchor="middle">0x4</text>
+<path d="M 341.6 98 L 347.6 111.0 L 341.6 124 L 369.9 124 L 375.9 111.0 L 369.9 98 Z" fill="#1f6feb22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="358.8" y="115" fill="#e6edf3" text-anchor="middle">0x5</text>
+<path d="M 375.9 98 L 381.9 111.0 L 375.9 124 L 404.2 124 L 410.2 111.0 L 404.2 98 Z" fill="#1f6feb22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="393.1" y="115" fill="#e6edf3" text-anchor="middle">0x6</text>
+<path d="M 410.2 98 L 416.2 111.0 L 410.2 124 L 736.0 124 L 742.0 111.0 L 736.0 98 Z" fill="#1f6feb22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="576.1" y="115" fill="#e6edf3" text-anchor="middle">0x7</text>
+<path d="M 742.0 98 L 748.0 111.0 L 742.0 124 L 736.0 124 L 742.0 111.0 L 736.0 98 Z" fill="#1f6feb22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="742.0" y="115" fill="#e6edf3" text-anchor="middle">0x7</text>
+<text x="12" y="166" fill="#58a6ff">full</text>
+<path d="M 170.0 178.0 L 204.3 178.0 L 204.3 178.0 L 238.6 178.0 L 238.6 178.0 L 273.0 178.0 L 273.0 178.0 L 307.3 178.0 L 307.3 178.0 L 341.6 178.0 L 341.6 178.0 L 375.9 178.0 L 375.9 178.0 L 410.2 178.0 L 410.2 178.0 L 427.4 178.0 L 427.4 144.0 L 444.6 144.0 L 444.6 144.0 L 593.3 144.0 L 593.3 144.0 L 639.0 144.0 L 639.0 144.0 L 742.0 144.0 L 742.0 144.0 L 742.0 144.0" fill="none" stroke="#3fb950" stroke-width="2"/>
+<text x="12" y="216" fill="#58a6ff">rd_en</text>
+<path d="M 170.0 228.0 L 204.3 228.0 L 204.3 228.0 L 238.6 228.0 L 238.6 228.0 L 273.0 228.0 L 273.0 228.0 L 307.3 228.0 L 307.3 228.0 L 341.6 228.0 L 341.6 228.0 L 375.9 228.0 L 375.9 228.0 L 410.2 228.0 L 410.2 228.0 L 427.4 228.0 L 427.4 228.0 L 444.6 228.0 L 444.6 228.0 L 593.3 228.0 L 593.3 228.0 L 639.0 228.0 L 639.0 194.0 L 742.0 194.0 L 742.0 194.0 L 742.0 194.0" fill="none" stroke="#3fb950" stroke-width="2"/>
+<text x="12" y="266" fill="#58a6ff">rd_data</text>
+<path d="M 170.0 248 L 176.0 261.0 L 170.0 274 L 736.0 274 L 742.0 261.0 L 736.0 248 Z" fill="#1f6feb22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="456.0" y="265" fill="#e6edf3" text-anchor="middle">0x0</text>
+<path d="M 742.0 248 L 748.0 261.0 L 742.0 274 L 736.0 274 L 742.0 261.0 L 736.0 248 Z" fill="#1f6feb22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="742.0" y="265" fill="#e6edf3" text-anchor="middle">0x0</text>
+<text x="12" y="316" fill="#58a6ff">empty</text>
+<path d="M 170.0 294.0 L 204.3 294.0 L 204.3 294.0 L 238.6 294.0 L 238.6 294.0 L 273.0 294.0 L 273.0 294.0 L 307.3 294.0 L 307.3 294.0 L 341.6 294.0 L 341.6 294.0 L 375.9 294.0 L 375.9 294.0 L 410.2 294.0 L 410.2 294.0 L 427.4 294.0 L 427.4 294.0 L 444.6 294.0 L 444.6 294.0 L 593.3 294.0 L 593.3 328.0 L 639.0 328.0 L 639.0 328.0 L 742.0 328.0 L 742.0 328.0 L 742.0 328.0" fill="none" stroke="#3fb950" stroke-width="2"/>
+</svg>
