@@ -97,7 +97,7 @@ async-fifo/
 
 ## Simulation & Results
 
-Requires [Icarus Verilog](http://iverilog.icarus.com/) (`iverilog`/`vvp`) and, optionally, [GTKWave](http://gtkwave.sourceforge.net/) for waveform viewing. A fully open-source flow.
+Requires [Icarus Verilog](https://steveicarus.github.io/iverilog/) (`iverilog`/`vvp`) and, optionally, [GTKWave](http://gtkwave.sourceforge.net/) for waveform viewing. A fully open-source flow.
 
 | Command | Description |
 | --- | --- |
